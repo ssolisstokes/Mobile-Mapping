@@ -1,0 +1,12 @@
+"","venue.id","longitude","latitude","venue.type","halloween.events","deals","food","cost","spook.factor","vibes","drink.rating","food.rating","walkability","safety","overall.score"
+"1","Shelby's Trio",-87.36006368,36.53033322,"Cocktails/Bougie","Yes","Yes","Yes","$5-$10",4.33333333333333,4,4.33333333333333,4,5,4.66666666666667,4.55
+"2","Electric Cowboy",-87.36915128,36.53944474,"Club","Yes","Yes","Yes","$5-$10",5,4.5,3,1.5,3.5,3,4
+"3","Blackhorse",-87.35889529,36.52750257,"Restaurant/Eatery","Yes","Yes","Yes","$15-$20",4.5,4,3.5,4,5,4.5,3.95
+"4","Mr. Billy's Bar & Grill",-87.41996886,36.55706806,"Dive Bar","Yes","Yes","Yes","$5-$10",4.33333333333333,3.66666666666667,4,4,2.33333333333333,4.33333333333333,3.8
+"5","Calle Taco",-87.35945054,36.52786856,"Restaurant/Eatery","Yes","Yes","Yes","$10-$15",3.5,3.5,4,4,5,5,3.65
+"6","Third Base",-87.36708993,36.51296014,"Sports Bar","Yes","Yes","Yes","$10-$15",3.5,2.5,2,2.5,2,3,3.35
+"7","The Crossroads Tavern",-87.35941343,36.52714251,"Bar","Yes","Yes","Yes","$10-$15",3,3,3,2,5,5,3.15
+"8","Getaway Lounge",-87.34640518,36.52851464,"Bar","Yes","Yes","Maybe","$10-$15",3,3,3,3,3,4,3.05
+"9","Classic Cue Billiards & Sports Bar",-87.36725838,36.5366256,"Pool Hall","Yes","Yes","Yes","$5-$10",3,3,3,3,3,3,3
+"10","O'Connor's Pub",-87.31572589,36.63309236,"Bar","Yes","Yes","No","$5-$10",3,3,4,1,4,3,3
+"11","Mr. Billy's Bent Wrench",-87.21661841,36.43486052,"Dive Bar","Yes","Yes","Yes","$10-$15",3,2,3,2,2,4,2.55
