@@ -1,3 +1,27 @@
+#file types to ignore
+*.Rproj
+*.txt
+*.Rhistory
+*.gslides
+*.RData
+*.tif
+*.R
+*/Data
+
+#files to ignore
+ghouls-night-out.html
+ghouls-night-out.Rmd
+mobile-mapping_halloween-bars.Rproj
+
+
+#RStudio files
+.Rproj.user/
+
+#Folders
+images/
+data/
+scripts/
+
 # History files
 .Rhistory
 .Rapp.history
